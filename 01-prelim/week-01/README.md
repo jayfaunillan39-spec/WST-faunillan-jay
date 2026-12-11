@@ -4,9 +4,9 @@
 
 | Field | Details |
 |---|---|
-| Student Name | [INSERT YOUR NAME] |
-| Course and Section | BSIT – 3rd Year, [INSERT YOUR SECTION] |
-| GitHub Username | [INSERT YOUR GITHUB USERNAME] |
+| Student Name | [JAY D. FAUNILLAN] |
+| Course| BSIT – 3rd Year,
+| GitHub Username | jayfaunillan39-spec |
 | Subject | Web Systems and Technologies |
 | Term | Prelim |
 | Week | 1 |
